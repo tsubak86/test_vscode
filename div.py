@@ -1,8 +1,9 @@
 def divide(a, b):
     if b == 0:
-        return "エラー：0で割ることはできません"
+        return None
     return a / b
 
-# 0で割るケースを実行してみます
-result = divide(10, 0)
-print("險育ｮ礼ｵ先棡:", result)
+# 実行用コード
+if __name__ == "__main__":
+    result = divide(10, 2)
+    print("計算結果:", result)
