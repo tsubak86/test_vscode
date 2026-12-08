@@ -1,8 +1,8 @@
 def divide(a, b):
     if b == 0:
-        return "�G���[�F0�Ŋ��邱�Ƃ͂ł��܂���"
+        return "エラー：0で割ることはできません"
     return a / b
 
-# 0で割るケースを実行してみま�?
+# 0縺ｧ蜑ｲ繧九こ繝ｼ繧ｹ繧貞ｮ溯｡後＠縺ｦ縺ｿ縺ｾ縺?
 result = divide(10, 0)
-print("計算結果:", result)
+print("險育ｮ礼ｵ先棡:", result)
