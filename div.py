@@ -1,6 +1,8 @@
 def divide(a, b):
+    if b == 0:
+        return "�G���[�F0�Ŋ��邱�Ƃ͂ł��܂���"
     return a / b
 
-# 0で割るケースを実行してみます
+# 0で割るケースを実行してみま�?
 result = divide(10, 0)
 print("計算結果:", result)
